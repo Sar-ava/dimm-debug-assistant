@@ -1,0 +1,15 @@
+=== DIMM FUNCTIONAL TEST ===
+Serial Number : SN26A00105
+Part Number   : RD5-16G-4800-A
+Work Order    : WO-100318
+Tester        : FT-03
+Slot          : 1
+Start Time    : 2026-12-30 09:18:00
+[09:18:02] POWER_ON ............ PASS  VIN=12.01V
+[09:18:04] PMIC_RAILS .......... PASS  VDD=1.100V VDDQ=1.100V VPP=1.803V
+[09:18:06] SPD_READ ............ PASS  CRC=OK
+[09:18:08] TS_READ ............. PASS  TS0=31.0C TS1=31.5C
+[09:18:10] RCD_CA_TRAINING ..... FAIL  ERR_CODE=E501 CA_LANE=CA4 EYE_WIDTH=0UI
+Result        : FAIL
+Error Code    : E501
+End Time      : 2026-12-30 09:18:10

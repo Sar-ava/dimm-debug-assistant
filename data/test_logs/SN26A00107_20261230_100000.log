@@ -1,0 +1,11 @@
+=== DIMM FUNCTIONAL TEST ===
+Serial Number : SN26A00107
+Part Number   : RD5-16G-4800-A
+Work Order    : WO-100318
+Tester        : FT-02
+Slot          : 3
+Start Time    : 2026-12-30 10:00:00
+[10:00:02] POWER_ON ............ FAIL  ERR_CODE=E999 VIN=11.98V IIN=3.9A LIMIT=2.5A
+Result        : FAIL
+Error Code    : E999
+End Time      : 2026-12-30 10:00:02

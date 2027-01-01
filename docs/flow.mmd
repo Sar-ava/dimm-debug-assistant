@@ -1,0 +1,14 @@
+flowchart LR
+    A[Operator scans<br/>failed module] --> B[Find latest<br/>test log for serial]
+    B -->|no log| X1[Check serial /<br/>was it tested?]
+    B --> C{Latest result}
+    C -->|PASS| X2[Nothing to debug]
+    C -->|FAIL| D[Match log against<br/>patterns in cookbook.xlsx]
+    D -->|no match| X3[Hold + call engineer<br/>code goes on report]
+    D --> E[Debug steps for<br/>that failure type]
+    E --> F{Rework<br/>needed?}
+    F -->|yes| G[Work out the part<br/>DQ map / sensor map]
+    G --> H[Look up part number<br/>in SAP BOM export]
+    H --> I[Rework card for<br/>rework operator]
+    E --> J[Card saved +<br/>scan history]
+    I --> J

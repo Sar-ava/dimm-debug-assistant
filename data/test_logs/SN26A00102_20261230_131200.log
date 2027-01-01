@@ -1,0 +1,16 @@
+=== DIMM FUNCTIONAL TEST ===
+Serial Number : SN26A00102
+Part Number   : RD5-32G-4800-A
+Work Order    : WO-100245
+Tester        : FT-03
+Slot          : 2
+Start Time    : 2026-12-30 13:12:00
+[13:12:02] POWER_ON ............ PASS  VIN=12.04V
+[13:12:04] PMIC_RAILS .......... PASS  VDD=1.101V VDDQ=1.101V VPP=1.796V
+[13:12:06] SPD_READ ............ PASS  CRC=OK
+[13:12:08] TS_READ ............. PASS  TS0=31.25C TS1=31.0C
+[13:12:10] RCD_CA_TRAINING ..... PASS
+[13:12:38] MEMTEST_MARCH_C ..... FAIL  ERR_CODE=E201 ADDR=0x3F2A1C40 DQ=37 EXPECTED=0xA5 ACTUAL=0xA1
+Result        : FAIL
+Error Code    : E201
+End Time      : 2026-12-30 13:12:38
